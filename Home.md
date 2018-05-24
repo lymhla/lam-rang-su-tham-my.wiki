@@ -5,7 +5,7 @@
 
 Khi răng bạn mọc lệch lạc, không đều thì bạn vẫn có thể chỉnh lại răng bằng phương pháp bọc răng sứ mà không phải tốn quá nhiều thời gian như phương pháp niềng răng. Với phương pháp phục hình lại hình dáng của răng, Bác sĩ và các kỹ thuật viên sẽ giúp bạn chỉnh lại răng không đều với hình dáng và màu sắc giống như răng thật của bạn. 
 
-“Cảnh báo” bài viết còn hơn 2000 chữ, bạn có thể click vào link với tiêu đề làm răng sứ thẩm mỹ loại nào tốt nhất giá dưới 6 triệu đồng để nắm ý chính
+“Cảnh báo” bài viết còn hơn 2000 chữ, bạn có thể click vào link với tiêu đề <a href="https://nhakhoahollywood.vn/lam-rang-su-tham-my-loai-nao-dep-nhat-trong-tam-gia-duoi-6-trieu/">làm răng sứ thẩm mỹ loại nào tốt nhất giá dưới 6 triệu đồng</a> để nắm ý chính
 
 ### 2.	Mang lại vẻ đẹp thẩm mỹ cho hàm răng
 
