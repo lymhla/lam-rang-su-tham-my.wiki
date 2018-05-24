@@ -5,6 +5,8 @@
 
 Khi răng bạn mọc lệch lạc, không đều thì bạn vẫn có thể chỉnh lại răng bằng phương pháp bọc răng sứ mà không phải tốn quá nhiều thời gian như phương pháp niềng răng. Với phương pháp phục hình lại hình dáng của răng, Bác sĩ và các kỹ thuật viên sẽ giúp bạn chỉnh lại răng không đều với hình dáng và màu sắc giống như răng thật của bạn. 
 
+"Cảnh báo" bài viết còn hơn 2000 chữ >.< Nếu bạn có thể click vào link [https://nhakhoahollywood.vn/lam-rang-su-tham-my-loai-nao-dep-nhat-trong-tam-gia-duoi-6-trieu/](Làm răng sứ thẩm mỹ loại nào đẹp nhất trong tầm giá dưới 6 triệu) để nắm ý chính
+
 ### 2.	Mang lại vẻ đẹp thẩm mỹ cho hàm răng
 
 Không phải ai sinh ra cũng may mắn sở hữu hay giữ được cho mình một hàm răng khỏe mạnh và sáng bóng đến suốt đời. Vì vậy, với phương pháp bọc răng sứ thì việc sở hữu một hàm răng đẹp đã không còn khó khăn nữa. Bạn có thể lựa chọn độ sáng cho răng để phù hợp với làn da của mình, việc lựa chọn phục hình răng sứ không kim loại sẽ mang lại cho bạn một hàm răng trắng sáng tư nhiên, giống như răng thật. 
