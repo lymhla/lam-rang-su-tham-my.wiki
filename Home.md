@@ -17,7 +17,7 @@ Hầu hết các răng sau khi điều trị bệnh lý, nếu không bọc răn
 ### 4.	Răng sứ có độ bền không thua gì răng thật
 
 Khi răng bạn bị các bệnh lý gây tổn thương răng thì bạn nên điều trị và phục hình lại răng trong thời gian sớm. Nếu cứ để tình trạng kéo dài, không điều trị kịp thời thì có thể làm mất răng hết.
-![răng sứ](https://commons.wikimedia.org/wiki/File:Bridge_from_dental_porcelain.jpg)
+![răng sứ](https://pixabay.com/en/metal-teeth-dental-denture-2431035/)
 
 ## Nên làm răng sứ loại nào là đẹp - bền - tự nhiên nhất hiện nay?
 
