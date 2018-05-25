@@ -10,7 +10,7 @@ Khi răng bạn mọc lệch lạc, không đều thì bạn vẫn có thể ch�
 ### 2.	Mang lại vẻ đẹp thẩm mỹ cho hàm răng
 
 Không phải ai sinh ra cũng may mắn sở hữu hay giữ được cho mình một hàm răng khỏe mạnh và sáng bóng đến suốt đời. Vì vậy, với phương pháp bọc răng sứ thì việc sở hữu một hàm răng đẹp đã không còn khó khăn nữa. Bạn có thể lựa chọn độ sáng cho răng để phù hợp với làn da của mình, việc lựa chọn phục hình răng sứ không kim loại sẽ mang lại cho bạn một hàm răng trắng sáng tư nhiên, giống như răng thật. 
-![Răng sứ tẩm mỹ](https://commons.wikimedia.org/wiki/File:Bridge_from_dental_porcelain.jpg)
+
 ### 3.	Giúp bảo vệ răng
 
 Theo thời gian, răng bạn sẽ phải chịu một số tổn thương do tác động từ hóa chất, nhiệt độ như mòn men răng, gây sâu răng,…Trong các trường hợp đó, phương pháp bọc răng sứ sẽ giúp bảo vệ răng không bị kích ứng bởi việc ăn uống hàng.
