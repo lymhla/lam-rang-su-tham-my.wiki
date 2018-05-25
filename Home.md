@@ -32,7 +32,7 @@ Câu trả lời là bạn nên làm răng sứ thẩm mỹ không kim loại đ
 Răng sứ kim loại và răng sứ toàn sứ loại đều có những ưu, nhược điểm nhất định. Tùy vào nhu cầu của mỗi khách hàng để có lựa chọn phù hợp nhất. Tuy nhiên, nếu so sánh cả về mặt thẩm mỹ và chức năng, thì răng sứ toàn sứ có nhiều ưu điểm vượt trội hơn:
 ![Răng sứ quý kim](http://goldrushco.com/wp-content/uploads/2014/02/Dental-Gold.jpg)
 
->>>> 【Tư vấn】<a href="https://medium.com/@lymh.hcs/gi%E1%BA%A3i-%C4%91%C3%A1p-2018-l%C3%A0m-r%C4%83ng-s%E1%BB%A9-ch%E1%BA%A5t-l%C6%B0%E1%BB%A3ng-v%C3%A0-an-to%C3%A0n-th%C3%AC-m%E1%BA%A5t-bao-nhi%C3%AAu-n%C4%83m-f820396a5672">làm răng sứ dùng được bao lâu, có an toàn không</a>
+>>>> 【Phải biết】<a href="https://medium.com/@lymh.hcs/gi%E1%BA%A3i-%C4%91%C3%A1p-2018-l%C3%A0m-r%C4%83ng-s%E1%BB%A9-ch%E1%BA%A5t-l%C6%B0%E1%BB%A3ng-v%C3%A0-an-to%C3%A0n-th%C3%AC-m%E1%BA%A5t-bao-nhi%C3%AAu-n%C4%83m-f820396a5672">làm răng sứ dùng được bao lâu, có an toàn không</a>
 
 Độ chịu lực cao, bền chắc: răng sứ không kim loại có độ chịu lực cao gấp 10 lần răng sinh lý. Sau khi phục hình răng sứ, khách hàng có thể ăn nhai hoàn toàn bình thường, không lo bong tróc hay vỡ mẻ. Có độ bền từ 15 – 20 năm, hoặc hơn thế. Đây cũng chính là một trong những lý do răng sứ toàn sứ là răng sứ tốt nhất.
 
