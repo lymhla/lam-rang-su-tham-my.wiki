@@ -30,6 +30,7 @@ Câu trả lời là bạn nên làm răng sứ thẩm mỹ không kim loại đ
 ## Tại sao lại khuyên bạn nên chọn làm răng sứ không kim loại?
 
 Răng sứ kim loại và răng sứ toàn sứ loại đều có những ưu, nhược điểm nhất định. Tùy vào nhu cầu của mỗi khách hàng để có lựa chọn phù hợp nhất. Tuy nhiên, nếu so sánh cả về mặt thẩm mỹ và chức năng, thì răng sứ toàn sứ có nhiều ưu điểm vượt trội hơn:
+![Răng sứ quý kim](http://goldrushco.com/wp-content/uploads/2014/02/Dental-Gold.jpg)
 
 Độ chịu lực cao, bền chắc: răng sứ không kim loại có độ chịu lực cao gấp 10 lần răng sinh lý. Sau khi phục hình răng sứ, khách hàng có thể ăn nhai hoàn toàn bình thường, không lo bong tróc hay vỡ mẻ. Có độ bền từ 15 – 20 năm, hoặc hơn thế. Đây cũng chính là một trong những lý do răng sứ toàn sứ là răng sứ tốt nhất.
 
@@ -56,7 +57,6 @@ Nhưng với những trường hợp bọc răng sứ toàn hàm thì trước �
 Răng sứ do bề mặt không có độ bám dính như răng thật nên khi gắn mắc cài bác sĩ sẽ dùng keo vật liệu chuyên dụng. Nếu niềng răng sau khi bọc răng sứ mà răng sứ không đạt chất lượng, kỹ thuật niềng răng của bác sĩ không được thực hiện kỹ càng thì sẽ rất dễ khiến cho răng sứ bị bể vỡ, nặng hơn có thể ảnh hưởng đến cùi răng thật bên trong.
 
 ### 2.	Làm răng sứ thẩm mỹ có đau không?
-![Răng sứ quý kim](http://goldrushco.com/wp-content/uploads/2014/02/Dental-Gold.jpg)
 
 Theo Bác sỹ nha khoa nhiều năm kinh nghiệm trong lĩnh vực phục hình răng sứ cho hay, nói bọc răng sứ không đau là không đúng. Bởi trước khi bọc sứ vào răng, các bác sỹ phải mài đi một lớp men răng thật, quy trình này được tiêm một liều thuốc tê nhằm giảm bớt cảm giác ê buốt cho khách hàng. Thao tác bọc sứ cho rằng chỉ định thường không mất quá nhiều thời gian, nhưng quan trọng các bước chuẩn bị cần phải thực hiện kỹ lưỡng để quá trình bọc sứ sẽ được chất lượng tốt.
 
